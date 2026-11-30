@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://airpurifierrepairchimneyservicecentre.shop/sitemap.xml
